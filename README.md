@@ -1,2 +1,2 @@
 # Talentup
-Thi give students to show their talent 
+This give students to show their talent 
